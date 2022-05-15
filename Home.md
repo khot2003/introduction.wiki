@@ -3,7 +3,8 @@
 ##  Introduction
 |SIno |Name| Hobbies|photos|
 |-----|----|--------|------|
-|1|Radhika khot|cooking|<img src="https://user-images.githubusercontent.com/105428024/168066204-ddc85ef3-89d2-4f23-9dba-8e181a44c26b.jpg" width=100 height=50>|
+|1|Radhika khot|cooking|<img src="https://user-images.githubusercontent.com/105428024/168474619-df5675ac-eb46-4bbb-8139-5dabc5face5b.jpeg" width=150 height=150>|
 |2|sheerkar gaonkar| gaming|
 |3|vivek phadake|gaming|
 
+     
